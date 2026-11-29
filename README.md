@@ -1,10 +1,8 @@
-# news-image-20261128-entry
+# news-image-20261128
 
-[![make.fun bounty](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
-
-[![Leaderboard rank](https://make.fun/badge/news-image-20261128/konisetiawan/news-image-20261128-entry/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard)
-
-[![Bounty reward](https://make.fun/badge/news-image-20261128/konisetiawan/news-image-20261128-entry/reward.svg)](https://make.fun/bounty/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/konisetiawan/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/konisetiawan/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 A drawn summary of 28 November 2026 world news, featuring the Kunar school blast as its hero story, alongside Taiwan's elections and nuclear referendum.
 
